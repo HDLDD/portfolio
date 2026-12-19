@@ -9,9 +9,16 @@ const CATS = [
 
 const CAT_LABEL = Object.fromEntries(CATS.map(c => [c.id, c.label]));
 
+const STATUS = {
+  active: { label: '维护中', cls: 'status-active' },
+  done: { label: '已完成', cls: 'status-done' },
+  archived: { label: '已归档 · 不再维护', cls: 'status-archived' }
+};
+
 const WORKS = [
   {
     id: 'nativethink',
+    status: 'active',
     cat: 'learning',
     title: 'NativeThink',
     sub: '用母语思维，说地道英语',
@@ -31,6 +38,7 @@ const WORKS = [
   },
   {
     id: 'cetexam',
+    status: 'archived',
     cat: 'learning',
     title: 'CetExam / CetThink',
     sub: '四六级备考应用',
@@ -50,6 +58,7 @@ const WORKS = [
   },
   {
     id: 'study-agent',
+    status: 'archived',
     cat: 'learning',
     title: 'Study Agent',
     sub: '对话式学习助手',
@@ -66,6 +75,7 @@ const WORKS = [
   },
   {
     id: 'comm-video',
+    status: 'archived',
     cat: 'video',
     title: '《通信原理》长视频',
     sub: '8 小时 29 分 · 14 章 227 场',
@@ -82,6 +92,7 @@ const WORKS = [
   },
   {
     id: 'video-series',
+    status: 'archived',
     cat: 'video',
     title: '分集课程 · 复数变换 / DSP / 光纤通信',
     sub: '把公式、波形和机制做成能动起来的图',
@@ -98,6 +109,7 @@ const WORKS = [
   },
   {
     id: 'video-studio',
+    status: 'active',
     cat: 'video',
     title: '视频自动化 · video-studio',
     sub: '多引擎编排与交付体系',
@@ -116,6 +128,7 @@ const WORKS = [
   },
   {
     id: 'farharbor',
+    status: 'done',
     cat: '3d',
     title: '远汀号 · FARHARBOR 01',
     sub: '虚构民用深空移民母舰',
@@ -132,6 +145,7 @@ const WORKS = [
   },
   {
     id: 'orbit350',
+    status: 'done',
     cat: '3d',
     title: 'Orbit 350',
     sub: '干扫吸尘机器人布局概念',
@@ -148,6 +162,7 @@ const WORKS = [
   },
   {
     id: 'rainport',
+    status: 'done',
     cat: '3d',
     title: 'RainPort · 夜泊便利店',
     sub: '暴雨夜街角 3D 交互场景',
@@ -164,6 +179,7 @@ const WORKS = [
   },
   {
     id: 'yebo',
+    status: 'done',
     cat: '3d',
     title: '榕湾里 · 城中村雨夜',
     sub: '可步行的岭南城中村街区',
@@ -180,6 +196,7 @@ const WORKS = [
   },
   {
     id: 'kiln',
+    status: 'done',
     cat: '3d',
     title: 'KILN · 旋坯',
     sub: '数字陶艺台',
@@ -196,6 +213,7 @@ const WORKS = [
   },
   {
     id: 'cymatics',
+    status: 'active',
     cat: '3d',
     title: '声形实验室 · Cymatics Lab',
     sub: '声音的几何',
@@ -215,6 +233,7 @@ const WORKS = [
   },
   {
     id: 'rabbit',
+    status: 'done',
     cat: '3d',
     title: '龟兔赛跑',
     sub: '兔子骑单车 · 12 秒 3D 动画',
@@ -230,6 +249,7 @@ const WORKS = [
   },
   {
     id: 'book',
+    status: 'archived',
     cat: 'research',
     title: '精神终于可以自洽的时代',
     sub: '文明论著 · v6.0 中英双语',
@@ -249,6 +269,7 @@ const WORKS = [
   },
   {
     id: 'chromatic',
+    status: 'archived',
     cat: 'research',
     title: '无彩色穿搭研究包',
     sub: 'PCI / AWP 量化研究',
@@ -265,6 +286,7 @@ const WORKS = [
   },
   {
     id: 'ai-skills',
+    status: 'active',
     cat: 'engineering',
     title: 'ai-skills · 33 个自建 Skill',
     sub: '把经验固化成可复用的 Agent 能力',
@@ -283,6 +305,7 @@ const WORKS = [
   },
   {
     id: 'whale',
+    status: 'active',
     cat: 'engineering',
     title: '小鲸鲸 · 陪伴型 AI',
     sub: 'QQ 机器人 + 桌面桌宠 + 语音对话',
@@ -299,6 +322,7 @@ const WORKS = [
   },
   {
     id: 'mc',
+    status: 'archived',
     cat: 'engineering',
     title: '网易 MC 基岩版模组工具链',
     sub: 'mc-toolkit + bedrock-testbed',
@@ -367,6 +391,7 @@ function renderGrid() {
       <div class="work-cover">
         <img src="${w.cover}" alt="${esc(w.title)} 封面" loading="lazy">
         <span class="work-cat">${esc(CAT_LABEL[w.cat])}</span>
+        <span class="work-status ${STATUS[w.status].cls}">${esc(STATUS[w.status].label)}</span>
         <span class="work-open" aria-hidden="true">↗</span>
       </div>
       <div class="work-body">
@@ -391,6 +416,8 @@ function openWork(id) {
   document.getElementById('dialog-cover').src = w.cover;
   document.getElementById('dialog-cover').alt = `${w.title} 封面`;
   document.getElementById('dialog-cat').textContent = CAT_LABEL[w.cat];
+  document.getElementById('dialog-status').textContent = STATUS[w.status].label;
+  document.getElementById('dialog-status').className = 'dialog-status ' + STATUS[w.status].cls;
   document.getElementById('dialog-subtitle').textContent = w.sub;
   document.getElementById('dialog-title').textContent = w.title;
   document.getElementById('dialog-summary').textContent = w.summary;
