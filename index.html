@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HDLDD · AI 协作作品集</title>
+  <meta name="description" content="HDLDD 的 AI 协作产出作品集：学习产品、讲解视频、3D 与交互、研究与理论、工程与硬件。">
+  <meta name="theme-color" content="#0a0f14">
+  <meta property="og:title" content="HDLDD · AI 协作作品集">
+  <meta property="og:description" content="四个半月，把 AI 用成生产系统：学习应用、2875 篇笔记、8h29 长片、3D 世界、理论著作与 33 个自建 Skill。">
+  <meta property="og:image" content="assets/img/covers/farharbor.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0f14'/%3E%3Cpath d='M14 40l10-18 8 12 6-8 12 14' fill='none' stroke='%23e9a56f' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='46' cy='18' r='4' fill='%235eead4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="回到顶部">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">HDLDD<em>/ 作品集</em></span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#works">作品</a>
+        <a href="#timeline">时间线</a>
+        <a href="#about">关于</a>
+      </nav>
+      <a class="header-link" href="https://github.com/HDLDD" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">AI-NATIVE MAKER · 2026</p>
+          <h1>把 AI 用成<br><span class="accent">生产系统</span></h1>
+          <p class="lede">四个半月，从学习应用、讲解视频，到可步行 3D 世界、公开理论著作与 33 个自建 Skill——不是零散作品，而是一套持续运转的创作与学习体系。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">浏览作品 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="https://github.com/HDLDD" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="hero-stats reveal" aria-label="关键数字">
+          <div class="stat"><strong>4.5<small>个月</small></strong><span>可追溯持续产出</span></div>
+          <div class="stat"><strong>33<small>个</small></strong><span>自建 / 定制 Skill</span></div>
+          <div class="stat"><strong>18<small>个</small></strong><span>公开展示作品</span></div>
+          <div class="stat"><strong>8h29<small>m</small></strong><span>最长讲解长片</span></div>
+          <div class="stat"><strong>7<small>个</small></strong><span>3D 与交互展示</span></div>
+          <div class="stat"><strong>5<small>条</small></strong><span>作品主线</span></div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#works" aria-label="向下浏览作品"><span></span></a>
+    </section>
+
+    <section class="section works-section" id="works">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>作品与产出</h2>
+        </div>
+        <p class="section-desc">按主线筛选，或搜索项目、技术栈与关键词。卡片标注维护状态：部分项目已完成并归档，不再持续维护。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="filters" id="filters" role="tablist" aria-label="作品分类"></div>
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.6-3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="search" type="search" placeholder="搜索项目 / 关键词…" aria-label="搜索作品" autocomplete="off">
+          <span class="count" id="count" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="works-grid" id="works-grid"></div>
+      <div class="empty" id="empty" hidden>
+        <strong>没有找到匹配的作品</strong>
+        <span>换个关键词，或切回「全部」。</span>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="timeline">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">TIMELINE</p>
+          <h2>四个半月，一条加速曲线</h2>
+        </div>
+        <p class="section-desc">从多模态试验到产品、体系与作品化。</p>
+      </div>
+      <ol class="timeline" id="timeline-list"></ol>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-card reveal">
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT THIS COLLECTION</p>
+          <h2>从「用 AI 答题」<br>到「让 AI 造系统」</h2>
+          <p>这里展示的是可追溯的 AI 协作产出：既有能打开的应用与网页，也有可复用的 Skill 与可播放的课程长片。每张卡片都对应本机真实工程，并如实标注维护状态——已归档项目仅作成果展示，不再投入持续维护。</p>
+          <div class="about-actions">
+            <a class="btn btn-primary" href="https://github.com/HDLDD" target="_blank" rel="noreferrer">访问 GitHub</a>
+            <a class="btn btn-ghost" href="https://github.com/HDLDD/ai-skills" target="_blank" rel="noreferrer">自建 Skill 仓库</a>
+          </div>
+        </div>
+        <div class="about-principles">
+          <div class="principle"><span>01</span><div><strong>流水线</strong><p>把重复流程封装成 Skill、模板与自动审计。</p></div></div>
+          <div class="principle"><span>02</span><div><strong>深度迭代</strong><p>理论书 v1→v6、通信原理 57 分钟→8.5 小时。</p></div></div>
+          <div class="principle"><span>03</span><div><strong>真实验证</strong><p>真机、真实构建、真实浏览器与游戏内验证。</p></div></div>
+          <div class="principle"><span>04</span><div><strong>诚实标记</strong><p>保留「待核对」「未验」与否定结果。</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">HDLDD<em>/ AI 协作作品集</em></span></a>
+        <p class="footer-note">整理于 2026-12-20 · 持续更新</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/HDLDD" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://github.com/HDLDD/ai-skills" target="_blank" rel="noreferrer">AI Skills</a>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="work-dialog" id="work-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" id="dialog-close" aria-label="关闭详情">×</button>
+      <div class="dialog-cover"><img id="dialog-cover" src="" alt=""></div>
+      <div class="dialog-body">
+        <div class="dialog-kicker"><span class="dialog-cat" id="dialog-cat"></span><span class="dialog-status" id="dialog-status"></span><span id="dialog-subtitle"></span></div>
+        <h3 id="dialog-title"></h3>
+        <p class="dialog-summary" id="dialog-summary"></p>
+        <div class="dialog-stats" id="dialog-stats"></div>
+        <ul class="dialog-details" id="dialog-details"></ul>
+        <div class="dialog-links" id="dialog-links"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <div class="noscript">需要启用 JavaScript 才能浏览作品网格与详情。</div>
+  </noscript>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

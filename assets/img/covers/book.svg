@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1218"/><stop offset="1" stop-color="#17212b"/></linearGradient>
+  <radialGradient id="glow" cx="80%" cy="15%" r="70%"><stop offset="0" stop-color="#e9a56f" stop-opacity=".34"/><stop offset="1" stop-color="#e9a56f" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx="10%" cy="95%" r="60%"><stop offset="0" stop-color="#5eead4" stop-opacity=".2"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="800" fill="url(#bg)"/><rect width="1280" height="800" fill="url(#glow)"/><rect width="1280" height="800" fill="url(#glow2)"/>
+<g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+<g opacity=".25" stroke="#e9a56f" stroke-width="1"><path d="M0 140h1280M0 660h1280M860 0v800"/></g>
+<rect x="760" y="80" width="390" height="640" rx="6" fill="#f4efe5"/>
+<rect x="760" y="80" width="46" height="640" rx="4" fill="#1d2833"/>
+<rect x="830" y="150" width="250" height="2" fill="#c9bfae"/>
+<text x="828" y="225" font-size="46" font-weight="700" fill="#16212b">精神终于</text>
+<text x="828" y="285" font-size="46" font-weight="700" fill="#16212b">可以自洽的时代</text>
+<text x="830" y="330" font-size="18" fill="#6a766f">The Era of Spiritual Self-Consistency</text>
+<rect x="830" y="370" width="70" height="4" fill="#d9824a"/>
+<text x="830" y="420" font-size="18" fill="#4c5a52">文明如何回应物质的丰裕、</text>
+<text x="830" y="450" font-size="18" fill="#4c5a52">时间的有限与肉体的脆弱。</text>
+<text x="830" y="600" font-size="22" font-weight="700" fill="#16212b">HDLDD</text>
+<text x="830" y="630" font-size="15" fill="#7a877f">v6.0 · 中英双语 · CC BY 4.0</text>
+<text x="70" y="120" font-size="18" letter-spacing="4" fill="#e9a56f">THEORY / v6.0</text>
+<text x="70" y="270" font-size="74" font-weight="800" fill="#f5f0e6">精神终于可以</text>
+<text x="70" y="360" font-size="74" font-weight="800" fill="#f5f0e6">自洽的时代</text>
+<text x="74" y="440" font-size="24" fill="#9fb0bf">从 v1 叙事史到 v6.0 公理化体系</text>
+<g font-size="19" fill="#d9e2ea">
+  <text x="74" y="560">四分架构</text><text x="200" y="560" fill="#7c8b99">底座 / 边界 / 出口 / 个体连续性协议</text>
+  <text x="74" y="606">六大未封闭缺口</text><text x="280" y="606" fill="#7c8b99">作者自省，终章在册</text>
+  <text x="74" y="652">自省篇</text><text x="200" y="652" fill="#7c8b99">v6.0 新增</text>
+</g>
+</g></svg>
