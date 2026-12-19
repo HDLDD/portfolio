@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1218"/><stop offset="1" stop-color="#17212b"/></linearGradient>
+  <radialGradient id="glow" cx="80%" cy="15%" r="70%"><stop offset="0" stop-color="#e9a56f" stop-opacity=".34"/><stop offset="1" stop-color="#e9a56f" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx="10%" cy="95%" r="60%"><stop offset="0" stop-color="#5eead4" stop-opacity=".2"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="800" fill="url(#bg)"/><rect width="1280" height="800" fill="url(#glow)"/><rect width="1280" height="800" fill="url(#glow2)"/>
+<g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+<text x="70" y="120" font-size="18" letter-spacing="4" fill="#5eead4">LEARNING OS</text>
+<text x="70" y="230" font-size="72" font-weight="800" fill="#f5f0e6">Study Agent</text>
+<text x="72" y="290" font-size="26" fill="#a9b8c6">讲透一个主题，然后把它写进你的 Obsidian。</text>
+<g>
+  <rect x="70" y="380" width="330" height="250" rx="20" fill="#131c25" stroke="#263340"/>
+  <circle cx="110" cy="424" r="14" fill="#5eead4"/><text x="138" y="431" font-size="20" fill="#dce6ef">对话式讲解</text>
+  <rect x="100" y="462" width="230" height="12" rx="6" fill="#2a3846"/><rect x="100" y="494" width="280" height="12" rx="6" fill="#22303d"/>
+  <rect x="100" y="526" width="180" height="12" rx="6" fill="#22303d"/><rect x="100" y="566" width="120" height="32" rx="16" fill="#1e4a45"/>
+  <text x="128" y="588" font-size="16" fill="#7de9db">五件套图文</text>
+</g>
+<path d="M420 505h70" stroke="#e9a56f" stroke-width="4" stroke-linecap="round"/><path d="M480 490l22 15-22 15" fill="none" stroke="#e9a56f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g>
+  <rect x="510" y="380" width="330" height="250" rx="20" fill="#131c25" stroke="#263340"/>
+  <circle cx="550" cy="424" r="14" fill="#e9a56f"/><text x="578" y="431" font-size="20" fill="#dce6ef">知识树 + 复习资料</text>
+  <g stroke="#5a6b7a" stroke-width="3" fill="none"><path d="M600 500h70M670 480v70M670 480h80M670 550h80M750 465v30M750 535v30"/></g>
+  <circle cx="590" cy="500" r="14" fill="#e9a56f"/><circle cx="760" cy="465" r="12" fill="#5eead4"/><circle cx="760" cy="535" r="12" fill="#a78bfa"/><circle cx="760" cy="585" r="10" fill="#5a6b7a"/>
+  <text x="540" y="610" font-size="15" fill="#7c8b99">按分支生成 / 一键复习资料</text>
+</g>
+<path d="M860 505h70" stroke="#e9a56f" stroke-width="4" stroke-linecap="round"/><path d="M920 490l22 15-22 15" fill="none" stroke="#e9a56f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g>
+  <rect x="950" y="380" width="260" height="250" rx="20" fill="#131c25" stroke="#263340"/>
+  <circle cx="990" cy="424" r="14" fill="#a78bfa"/><text x="1018" y="431" font-size="20" fill="#dce6ef">Obsidian Vault</text>
+  <g fill="#22303d"><rect x="980" y="466" width="190" height="14" rx="7"/><rect x="980" y="498" width="150" height="14" rx="7"/><rect x="980" y="530" width="175" height="14" rx="7"/><rect x="980" y="562" width="110" height="14" rx="7"/></g>
+  <text x="980" y="610" font-size="15" fill="#7c8b99">D:\Study vault</text>
+</g>
+<text x="70" y="720" font-size="20" fill="#8b9aa8">KaTeX 公式 · 知识树折叠 · 会话收纳夹 · 流式进度 · 自动索引</text>
+</g></svg>

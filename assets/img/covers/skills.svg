@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1218"/><stop offset="1" stop-color="#17212b"/></linearGradient>
+  <radialGradient id="glow" cx="80%" cy="15%" r="70%"><stop offset="0" stop-color="#e9a56f" stop-opacity=".34"/><stop offset="1" stop-color="#e9a56f" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx="10%" cy="95%" r="60%"><stop offset="0" stop-color="#5eead4" stop-opacity=".2"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="800" fill="url(#bg)"/><rect width="1280" height="800" fill="url(#glow)"/><rect width="1280" height="800" fill="url(#glow2)"/>
+<g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+<text x="70" y="120" font-size="18" letter-spacing="4" fill="#5eead4">AI SKILLS REPO</text>
+<text x="70" y="250" font-size="150" font-weight="800" fill="#f5f0e6">33</text>
+<text x="300" y="190" font-size="52" font-weight="700" fill="#f5f0e6">个自建 Skill</text>
+<text x="302" y="240" font-size="22" fill="#9fb0bf">github.com/HDLDD/ai-skills</text>
+<g font-size="20" fill="#dce6ef">
+  <rect x="70" y="340" width="250" height="58" rx="29" fill="#15202a" stroke="#33414f"/><text x="110" y="377">视频自动化 6</text>
+  <rect x="340" y="340" width="250" height="58" rx="29" fill="#15202a" stroke="#33414f"/><text x="380" y="377">课程笔记 4</text>
+  <rect x="610" y="340" width="250" height="58" rx="29" fill="#15202a" stroke="#33414f"/><text x="650" y="377">学习产品 9</text>
+  <rect x="880" y="340" width="290" height="58" rx="29" fill="#15202a" stroke="#33414f"/><text x="920" y="377">3D / 角色 4</text>
+  <rect x="70" y="416" width="250" height="58" rx="29" fill="#15202a" stroke="#33414f"/><text x="110" y="453">嵌入式 / EDA 6</text>
+  <rect x="340" y="416" width="250" height="58" rx="29" fill="#15202a" stroke="#33414f"/><text x="380" y="453">桌面与系统 4</text>
+</g>
+<rect x="70" y="530" width="1140" height="180" rx="22" fill="#101a23" stroke="#2a3948"/>
+<g font-family="Consolas, monospace" font-size="18" fill="#8fa2b3">
+  <text x="100" y="580">video-studio  ·  explainer-video-pipeline  ·  manim-hybrid-pipeline  ·  motion-polish</text>
+  <text x="100" y="614">video-course-obsidian-notes  ·  douyin-obsidian-notes  ·  pptx-pdf-obsidian-notes</text>
+  <text x="100" y="648">nativethink-drive  ·  nativethink-inject  ·  sm2-vocab-progress  ·  wordbank-pipeline</text>
+  <text x="100" y="682">character-atelier  ·  solarpunk-architecture  ·  stm32-new-project  ·  easyeda-*  ·  solidworks-*</text>
+</g>
+</g></svg>
